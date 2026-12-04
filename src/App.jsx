@@ -7,6 +7,12 @@ import JsxsimpleEX from './jsxEx/jsxsimpleEx'
 import Divex from './ReactFragment/Withdiv'
 import './ReactFragment/WithFragment'
 import UseFragment from './ReactFragment/WithFragment'
+import NormalFunWithClassWithoutCunst from './ClassEvents.jsx/NormalFunWithClassWithoutCunst'
+import ClassWithConstWithNormalFun from './ClassEvents.jsx/ClassWithConstWithNormalFun'
+import ClassWithConstWithNormalFunBindInConst from './ClassEvents.jsx/ClassWithConstWithNorFunBindInConst'
+import ClassWithConstWithArrowfun from './ClassEvents.jsx/ClassWithConstWithArrowfun'
+import ClassWithConstCallUsingArrowFun from './ClassEvents.jsx/ClassWithConstCallUsingArrowFun'
+import ArrowFunction from './FunctionEvent/ArrowFunction'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -17,8 +23,15 @@ function App() {
 
 
       {/* <JsxsimpleEX /> */}
-      <Divex />
-      <UseFragment />
+      {/* <Divex /> */}
+      {/* <UseFragment /> */}
+
+      <NormalFunWithClassWithoutCunst />
+      <ClassWithConstWithNormalFun />
+      <ClassWithConstWithNormalFunBindInConst />
+      <ClassWithConstWithArrowfun />
+      <ClassWithConstCallUsingArrowFun />
+      <ArrowFunction />
 
       
     </>
