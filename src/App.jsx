@@ -13,6 +13,12 @@ import ClassWithConstWithNormalFunBindInConst from './ClassEvents.jsx/ClassWithC
 import ClassWithConstWithArrowfun from './ClassEvents.jsx/ClassWithConstWithArrowfun'
 import ClassWithConstCallUsingArrowFun from './ClassEvents.jsx/ClassWithConstCallUsingArrowFun'
 import ArrowFunction from './FunctionEvent/ArrowFunction'
+import Mount from './ReactLifeCycle/Mount'
+import Constructor from './ReactLifeCycle/Constructor'
+import GetDeriver from './ReactLifeCycle/GetDeriver'
+import ComponentDidMount from './ReactLifeCycle/ComponentDidMount'
+import ShouldCompUpdate from './ReactLifeCycle/Updating/ShouldCompUpdate'
+import WithoutShouldUpdate from './ReactLifeCycle/Updating/WithoutShouldUpdate'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -26,12 +32,19 @@ function App() {
       {/* <Divex /> */}
       {/* <UseFragment /> */}
 
-      <NormalFunWithClassWithoutCunst />
-      <ClassWithConstWithNormalFun />
-      <ClassWithConstWithNormalFunBindInConst />
-      <ClassWithConstWithArrowfun />
-      <ClassWithConstCallUsingArrowFun />
-      <ArrowFunction />
+       {/* <NormalFunWithClassWithoutCunst />  */}
+     <ClassWithConstWithNormalFun />
+      {/* <ClassWithConstWithNormalFunBindInConst /> */}
+      {/* <ClassWithConstWithArrowfun /> */}
+      {/* <ClassWithConstCallUsingArrowFun /> */}
+      {/* <ArrowFunction  />  */}
+
+      {/* <Mount /> */}
+      {/* <Constructor /> */}
+      {/* <GetDeriver /> */}
+      {/* <ComponentDidMount /> */}
+      {/* <ShouldCompUpdate /> */}
+      {/* <WithoutShouldUpdate/> */}
 
       
     </>
