@@ -9,6 +9,7 @@ export default class ShouldCompUpdate extends Component{
     }
     shouldComponentUpdate(nextProps,nextState){
         console.log("should Component Update");
+        console.log(nextState);
         return true
     }
 
