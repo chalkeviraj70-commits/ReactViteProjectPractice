@@ -19,6 +19,7 @@ import GetDeriver from './ReactLifeCycle/GetDeriver'
 import ComponentDidMount from './ReactLifeCycle/ComponentDidMount'
 import ShouldCompUpdate from './ReactLifeCycle/Updating/ShouldCompUpdate'
 import WithoutShouldUpdate from './ReactLifeCycle/Updating/WithoutShouldUpdate'
+import GetSnapshot from './ReactLifeCycle/Updating/GetSnapshot'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -33,7 +34,7 @@ function App() {
       {/* <UseFragment /> */}
 
        {/* <NormalFunWithClassWithoutCunst />  */}
-     <ClassWithConstWithNormalFun />
+     {/* <ClassWithConstWithNormalFun /> */}
       {/* <ClassWithConstWithNormalFunBindInConst /> */}
       {/* <ClassWithConstWithArrowfun /> */}
       {/* <ClassWithConstCallUsingArrowFun /> */}
@@ -45,7 +46,7 @@ function App() {
       {/* <ComponentDidMount /> */}
       {/* <ShouldCompUpdate /> */}
       {/* <WithoutShouldUpdate/> */}
-
+      <GetSnapshot />
       
     </>
   )
