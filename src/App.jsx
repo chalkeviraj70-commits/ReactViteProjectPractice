@@ -21,6 +21,17 @@ import ShouldCompUpdate from './ReactLifeCycle/Updating/ShouldCompUpdate'
 import WithoutShouldUpdate from './ReactLifeCycle/Updating/WithoutShouldUpdate'
 import GetSnapshot from './ReactLifeCycle/Updating/GetSnapshot'
 
+// import UseStateEx from './ClassEvents.jsx/Hooks/Ex'
+import CurrentTime from './HooksInReact/Hooks/HooksAssignment/CurrentTime'
+import DisplayMsg from './HooksInReact/Hooks/HooksAssignment/DisplayMsg'
+import FruitChange from './HooksInReact/Hooks/HooksAssignment/FruitChange'
+import CounterWithDiffButton from './HooksInReact/Hooks/HooksAssignment/CounterWithDiffButton'
+import StudentDetails from './HooksInReact/Hooks/HooksAssignment/StudentDetails'
+import UpdateWithDestructoring from './HooksInReact/Hooks/UpdateWithDestructoring'
+import Normalex from './HooksInReact/Hooks/Normalex'
+import UnmoutingStd from './ReactLifeCycle/Unmounting/UnmountStd'
+
+
 function App() {
   const [count, setCount] = useState(0)
 
@@ -46,7 +57,24 @@ function App() {
       {/* <ComponentDidMount /> */}
       {/* <ShouldCompUpdate /> */}
       {/* <WithoutShouldUpdate/> */}
-      <GetSnapshot />
+      {/* <GetSnapshot /> */}
+      {/* <UnmoutingStd /> */}
+      {/* <Normalex /> */}
+     {/* <UpdateWithDestructoring /> */}
+      {/* <StudentDetails/> */}
+       {/* <CounterWithDiffButton /> */}
+      
+      <FruitChange />
+
+      {/* <div  className='addmsg'>
+        <DisplayMsg />
+         
+      </div> */}
+
+
+      {/* <CurrentTime /> */}
+    
+     
       
     </>
   )
