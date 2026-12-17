@@ -6,32 +6,13 @@ const  DisplayMsg  =()=>{
 let change=()=>{
     if(msg==""){
         setshowmsg("this is updated msg")
+    
+       
     }
     else{
         setshowmsg("")
     }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
     return(<>
 

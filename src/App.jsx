@@ -30,6 +30,10 @@ import StudentDetails from './HooksInReact/Hooks/HooksAssignment/StudentDetails'
 import UpdateWithDestructoring from './HooksInReact/Hooks/UpdateWithDestructoring'
 import Normalex from './HooksInReact/Hooks/Normalex'
 import UnmoutingStd from './ReactLifeCycle/Unmounting/UnmountStd'
+import DigitalClock from './HooksInReact/Hooks/HooksAssignment/DigitalClock'
+import EffectUpdate from './HooksInReact/Hooks/UseEffect/UseEffectex'
+// import EffectUpdate from './HooksInReact/Hooks/UseEffect/UseEffectex'
+
 
 
 function App() {
@@ -64,15 +68,19 @@ function App() {
       {/* <StudentDetails/> */}
        {/* <CounterWithDiffButton /> */}
       
-      <FruitChange />
+      {/* <FruitChange /> */}
 
-      {/* <div  className='addmsg'>
+     {/* <div  className='addmsg'>
         <DisplayMsg />
          
-      </div> */}
+      </div>  */}
 
 
       {/* <CurrentTime /> */}
+      {/* <DigitalClock /> */}
+
+      {/* <EffectUpdate /> */}
+      <EffectUpdate />
     
      
       
