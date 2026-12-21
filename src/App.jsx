@@ -32,7 +32,9 @@ import Normalex from './HooksInReact/Hooks/Normalex'
 import UnmoutingStd from './ReactLifeCycle/Unmounting/UnmountStd'
 import DigitalClock from './HooksInReact/Hooks/HooksAssignment/DigitalClock'
 import EffectUpdate from './HooksInReact/Hooks/UseEffect/UseEffectex'
-// import EffectUpdate from './HooksInReact/Hooks/UseEffect/UseEffectex'
+import Header from './LayoutAssignnment/Header'
+import ArrayCard from './LayoutAssignnment/ArrayCard'
+
 
 
 
@@ -80,7 +82,19 @@ function App() {
       {/* <DigitalClock /> */}
 
       {/* <EffectUpdate /> */}
-      <EffectUpdate />
+      {/* <EffectUpdate /> */}
+
+
+      <Header />
+      <div className="arrcardgrid">
+          <ArrayCard />
+      </div>
+     
+
+ 
+ 
+ 
+ 
     
      
       
