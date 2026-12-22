@@ -34,6 +34,14 @@ import DigitalClock from './HooksInReact/Hooks/HooksAssignment/DigitalClock'
 import EffectUpdate from './HooksInReact/Hooks/UseEffect/UseEffectex'
 import Header from './LayoutAssignnment/Header'
 import ArrayCard from './LayoutAssignnment/ArrayCard'
+import NormalEvent from './FunctionEvent/NormalEvent'
+import FormEventEx from './FunctionEvent/FormEvent/FormEventEx'
+import EventWithSameFunction from './FunctionEvent/FormEvent/EventWithSameFunction'
+import FormEventCity from './FunctionEvent/FormEvent/FormEeventCity'
+import FormEventForChecked from './FunctionEvent/FormEvent/FormEventForChecked'
+import Assignment1 from './FunctionEvent/FormEvent/Assignment1'
+import FormEeventAddress from './FunctionEvent/FormEvent/FormEventAddress'
+import Hobbies from './FunctionEvent/FormEvent/Hobbies'
 
 
 
@@ -85,10 +93,23 @@ function App() {
       {/* <EffectUpdate /> */}
 
 
-      <Header />
+      {/* <Header />
       <div className="arrcardgrid">
           <ArrayCard />
-      </div>
+      </div> */}
+
+
+      {/* <NormalEvent /> */}
+
+      {/* <FormEventEx /> */}
+
+      {/* <EventWithSameFunction/> */}
+      {/* <FormEventCity /> */}
+      {/* <FormEventForChecked /> */}
+
+      {/* <Assignment1/> */}
+      {/* <FormEeventAddress /> */}
+      <Hobbies />
      
 
  
