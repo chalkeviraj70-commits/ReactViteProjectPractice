@@ -42,6 +42,10 @@ import FormEventForChecked from './FunctionEvent/FormEvent/FormEventForChecked'
 import Assignment1 from './FunctionEvent/FormEvent/Assignment1'
 import FormEeventAddress from './FunctionEvent/FormEvent/FormEventAddress'
 import Hobbies from './FunctionEvent/FormEvent/Hobbies'
+import EventWithObj from './FunctionEvent/FormEventWithObject/EventWithObj'
+import LoginEvent from './FunctionEvent/AssignmentFormEvent/LoginEvent'
+import RegistrationEvent from './FunctionEvent/AssignmentFormEvent/RegistrationEvent'
+import Context from './ContextAPI/Context'
 
 
 
@@ -109,7 +113,22 @@ function App() {
 
       {/* <Assignment1/> */}
       {/* <FormEeventAddress /> */}
-      <Hobbies />
+      {/* <Hobbies /> */}
+
+      {/* <EventWithObj /> */}
+
+  {/* <div className="login">
+      <LoginEvent />
+  </div> */}
+
+{/* <div className="register">
+    <RegistrationEvent />
+</div> */}
+
+
+<Context />
+
+    
      
 
  
