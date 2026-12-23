@@ -1,0 +1,27 @@
+.loginform{
+    height: 300px;
+    width: 350px;
+    border: 1px solid red;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#email{
+    width: 250px;
+}
+
+#pass{
+    width: 250px;
+}
+#but{
+    text-align: center;
+    width: 100px;
+    height: 30px;
+}
+/* form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+} */
