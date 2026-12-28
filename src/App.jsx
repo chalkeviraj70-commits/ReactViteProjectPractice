@@ -46,6 +46,10 @@ import EventWithObj from './FunctionEvent/FormEventWithObject/EventWithObj'
 import LoginEvent from './FunctionEvent/AssignmentFormEvent/LoginEvent'
 import RegistrationEvent from './FunctionEvent/AssignmentFormEvent/RegistrationEvent'
 import Context from './ContextAPI/Context'
+import Usecontextex from './UseContext/Usecontectex'
+import NormalEX from './UseRef/Normalex'
+import WithUseRef from './WithUseRef'
+
 
 
 
@@ -126,7 +130,14 @@ function App() {
 </div> */}
 
 
-<Context />
+{/* <Context /> */}
+
+{/* <Usecontextex /> */}
+
+{/* <NormalEX /> */}
+
+
+<WithUseRef />
 
     
      
