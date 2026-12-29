@@ -45,10 +45,16 @@ import Hobbies from './FunctionEvent/FormEvent/Hobbies'
 import EventWithObj from './FunctionEvent/FormEventWithObject/EventWithObj'
 import LoginEvent from './FunctionEvent/AssignmentFormEvent/LoginEvent'
 import RegistrationEvent from './FunctionEvent/AssignmentFormEvent/RegistrationEvent'
-import Context from './ContextAPI/Context'
-import Usecontextex from './UseContext/Usecontectex'
-import NormalEX from './UseRef/Normalex'
-import WithUseRef from './UseRef/WithUseRef'
+import Context from './HooksInReact/ContextAPI/Context'
+import Usecontextex from './HooksInReact/UseContext/Usecontectex'
+import NormalEX from './HooksInReact/UseRef/Normalex'
+import WithUseRef from './HooksInReact/UseRef/WithUseRef'
+import Normalcallback from './HooksInReact/UseCallback/Normalcallback'
+import ParentCallback from './HooksInReact/UseCallback/Parentcallback'
+import { Link, Links, Route, Routes } from 'react-router-dom'
+import Home from './Routers/Home'
+import Contact from './Routers/Contact'
+import About from './Routers/About'
 
 
 
@@ -137,7 +143,29 @@ function App() {
 {/* <NormalEX /> */}
 
 
-<WithUseRef />
+{/* <WithUseRef /> */}
+
+
+{/* <Normalcallback/> */}
+
+{/* <ParentCallback/> */}
+
+<nav>
+  <Link to={'/'}>Home</Link>
+  <Link to={'/About'}>About</Link>
+  <Link to={ '/Contact'}>Contact</Link>  
+</nav>
+
+
+<Routes>
+   <Route path='/'   Component={Home}></Route>
+<Route path='/About'   Component={About}></Route>
+<Route path='/Contact'   Component={Contact}></Route>
+</Routes>
+
+ 
+
+
 
     
      

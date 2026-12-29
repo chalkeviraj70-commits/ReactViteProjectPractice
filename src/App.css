@@ -222,3 +222,52 @@
   justify-content: center;
   border: 1px solid red;
 }
+
+.home{
+  height: 800px;
+  width: 100%;
+    background-image: url("first.webp");
+   background-repeat: no-repeat;
+   background-size: cover;
+   display: flex;
+   flex-direction: column;
+   /* justify-content: center; */
+   align-items: center;
+   gap: 50px;
+}
+
+.about{
+  height: 800px;
+  width: 100%;
+    background-image: url("id1.jpg");
+   background-repeat: no-repeat;
+   background-size: cover;
+   display: flex;
+   flex-direction: column;
+   /* justify-content: center; */
+   align-items: center;
+   gap: 50px;
+}
+.contact{
+  height: 800px;
+  width: 100%;
+    background-image: url("id4.jpg");
+   background-repeat: no-repeat;
+   background-size: cover;
+   display: flex;
+   flex-direction: column;
+   /* justify-content: center; */
+   align-items: center;
+   gap: 50px;
+}
+
+nav{
+  width: 100%;
+  height: 30px;
+  background-color: aqua;
+  display: flex;
+  gap: 30px;
+  /* align-items: center; */
+  justify-content:center ;
+
+}
