@@ -55,6 +55,18 @@ import { Link, Links, Route, Routes } from 'react-router-dom'
 import Home from './Routers/Home'
 import Contact from './Routers/Contact'
 import About from './Routers/About'
+import UsenavigateEx from './HooksInReact/UseNavigate/UsenavigateEx'
+import Extrapage from './HooksInReact/UseNavigate/Extrapage'
+import Studentpara from './HooksInReact/Hooks/UseParams/Studentpara'
+import searchParamsex from './HooksInReact/SearchParams/Searchparamsex'
+import Querystring from './HooksInReact/SearchParams/Querystring'
+import Registertest from './HooksInReact/UseNavigate/Assignment1/Registertest'
+import Loginnav from './HooksInReact/UseNavigate/Assignment1/Loginnav'
+import Dashboard from './HooksInReact/UseNavigate/Assignment1/Dashboard'
+import Productpage from './HooksInReact/UseNavigate/Assignment2/Productpage'
+import CarCards from './HooksInReact/UseNavigate/Assignment3/CarCards'
+import DisplayCards from './HooksInReact/UseNavigate/Assignment3/DisplayCard'
+import CarDetails from './HooksInReact/UseNavigate/Assignment3/CarDisplay'
 
 
 
@@ -150,7 +162,7 @@ function App() {
 
 {/* <ParentCallback/> */}
 
-<nav>
+{/* <nav>
   <Link to={'/'}>Home</Link>
   <Link to={'/About'}>About</Link>
   <Link to={ '/Contact'}>Contact</Link>  
@@ -160,8 +172,26 @@ function App() {
 <Routes>
    <Route path='/'   Component={Home}></Route>
 <Route path='/About'   Component={About}></Route>
-<Route path='/Contact'   Component={Contact}></Route>
-</Routes>
+<Route path='/Contact'   Component={Contact}></Route> */}
+
+
+{/* Usenavugate
+<Route path='/extra'  Component={Extrapage}></Route>
+<Route path='/Navigate'  Component={UsenavigateEx}></Route>
+<Route path='/student/:studid'  Component={Studentpara}></Route>
+<Route path='/student'    Component={searchParamsex}></Route>
+<Route path='/product'   Component={Querystring}></Route>
+</Routes> */}
+
+
+{/* <Routes>
+  <Route path='/'   Component={Registertest}></Route>
+  <Route path='/login'  Component={Loginnav}></Route>
+  <Route path='/dashboard'   Component={Dashboard}></Route>
+</Routes> */}
+
+
+{/* <Productpage /> */}
 
  
 
@@ -169,9 +199,23 @@ function App() {
 
     
      
+{/* <div className="regnav">
+ 
+ <Registertest/>
 
- 
- 
+ </div> */}
+
+ {/* <Loginnav/> */}
+
+
+<div className="arraycardgrid">
+ {/* <CarCards /> */}
+
+ <Routes>
+  <Route path='/'   Component={CarCards}></Route>
+  <Route path='/car/:id'   Component={CarDetails}></Route>
+ </Routes>
+ </div>
  
  
     
